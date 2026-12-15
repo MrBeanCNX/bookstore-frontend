@@ -1,0 +1,16 @@
+@use './variable.scss' as *;
+
+@mixin gradient ($start-color, $percent-start, $end-color, $percent-end, $direction: to right) {
+  background: $start-color !important;
+  background: -webkit-linear-gradient($direction, $start-color $percent-start, $end-color $percent-end) !important;
+  background: linear-gradient($direction, $start-color $percent-start, $end-color $percent-end) !important;
+}
+@mixin truncate-lines($lines: 3) {
+  display: -webkit-box !important;
+  -webkit-line-clamp: $lines;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-clamp: $lines !important;
+  box-orient: vertical;
+}

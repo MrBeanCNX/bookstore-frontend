@@ -1,0 +1,6 @@
+@use './variable.scss' as *;
+
+@use 'vuetify/settings' with (
+  $body-font-family: $font-family,
+  $heading-font-family: $font-family
+);
